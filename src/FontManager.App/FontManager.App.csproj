@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FontManager.App</RootNamespace>
+    <AssemblyName>FontManager</AssemblyName>
+    <NeutralLanguage>nl-NL</NeutralLanguage>
+    <AssemblyVersion>2026.8.26.0</AssemblyVersion>
+    <FileVersion>2026.8.26.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FontManager.Core\FontManager.Core.csproj" />
+  </ItemGroup>
+
+</Project>

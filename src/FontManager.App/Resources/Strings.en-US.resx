@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>FontManager</value>
+  </data>
+  <data name="MenuLanguage" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="MenuTheme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ColumnFamily" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColumnStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusInstalled" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="StatusNotInstalled" xml:space="preserve">
+    <value>Not installed</value>
+  </data>
+  <data name="ButtonInstallFont" xml:space="preserve">
+    <value>Install font…</value>
+  </data>
+  <data name="ButtonRemoveFont" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="LabelPreviewText" xml:space="preserve">
+    <value>Custom preview text</value>
+  </data>
+  <data name="LabelFontSize" xml:space="preserve">
+    <value>Font size</value>
+  </data>
+  <data name="LabelWeight" xml:space="preserve">
+    <value>Weight</value>
+  </data>
+  <data name="LabelStyle" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="LabelStretch" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="LabelFilePath" xml:space="preserve">
+    <value>File location</value>
+  </data>
+  <data name="LabelScope" xml:space="preserve">
+    <value>Install scope</value>
+  </data>
+  <data name="ScopePerUser" xml:space="preserve">
+    <value>Current user</value>
+  </data>
+  <data name="ScopeMachine" xml:space="preserve">
+    <value>All users (machine-wide)</value>
+  </data>
+  <data name="ScopeUnknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Search by name…</value>
+  </data>
+  <data name="ConfirmRemoveTitle" xml:space="preserve">
+    <value>Remove font</value>
+  </data>
+  <data name="ConfirmRemoveMessage" xml:space="preserve">
+    <value>Are you sure you want to remove '{0}'? This deletes the font file from your computer.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ErrorInstallFailed" xml:space="preserve">
+    <value>Installing the font failed: {0}</value>
+  </data>
+  <data name="ErrorRemoveFailed" xml:space="preserve">
+    <value>Removing the font failed: {0}</value>
+  </data>
+  <data name="ErrorMachineScopeRemove" xml:space="preserve">
+    <value>Machine-wide fonts cannot be removed from the app yet.</value>
+  </data>
+  <data name="ErrorUnexpected" xml:space="preserve">
+    <value>An unexpected error occurred: {0}. The app keeps running, but please check that everything still displays correctly.</value>
+  </data>
+  <data name="StatusBarCount" xml:space="preserve">
+    <value>{0} fonts found</value>
+  </data>
+  <data name="PreviewPangram" xml:space="preserve">
+    <value>The quick brown fox jumps over the lazy dog</value>
+  </data>
+  <data name="PreviewDigits" xml:space="preserve">
+    <value>0123456789</value>
+  </data>
+  <data name="PreviewPunctuation" xml:space="preserve">
+    <value>!@#$%&amp;*()_+-=[]{}|;:'",.&lt;&gt;/?~`</value>
+  </data>
+  <data name="PreviewDiacritics" xml:space="preserve">
+    <value>é è ë ï ö ü à â ç ñ ß Ä Ö Ü</value>
+  </data>
+  <data name="TooltipInstallFont" xml:space="preserve">
+    <value>Install a .ttf or .otf file for your own user account (no admin rights needed).</value>
+  </data>
+  <data name="TooltipRemoveFont" xml:space="preserve">
+    <value>You can only remove fonts you installed yourself for your user account through this app. System fonts can't be removed from the app yet.</value>
+  </data>
+  <data name="ButtonAddFolder" xml:space="preserve">
+    <value>Add folder…</value>
+  </data>
+  <data name="ButtonInstallMissingStyles" xml:space="preserve">
+    <value>Install missing styles</value>
+  </data>
+  <data name="StatusPartiallyInstalled" xml:space="preserve">
+    <value>Partially installed</value>
+  </data>
+  <data name="StatusScanning" xml:space="preserve">
+    <value>{0} folders scanned, {1} fonts found…</value>
+  </data>
+  <data name="StatusScanFoundCount" xml:space="preserve">
+    <value>{0} not-yet-installed fonts found in scanned folders</value>
+  </data>
+  <data name="TooltipAddFolder" xml:space="preserve">
+    <value>Add a folder to scan in the background for font files (.ttf/.otf/.ttc/.otc) that aren't installed yet.</value>
+  </data>
+  <data name="TooltipInstallMissingStyles" xml:space="preserve">
+    <value>Install all not-yet-installed styles (e.g. Regular/Bold/Italic) of this font at once, for your own user account.</value>
+  </data>
+  <data name="ErrorInstallFailedForStyle" xml:space="preserve">
+    <value>Installing style '{0}' failed: {1}</value>
+  </data>
+  <data name="ErrorInstallPartiallyFailed" xml:space="preserve">
+    <value>{0} of {1} styles were installed.</value>
+  </data>
+  <data name="ButtonInstallSelectedFonts" xml:space="preserve">
+    <value>Install selected fonts</value>
+  </data>
+  <data name="TooltipInstallSelectedFonts" xml:space="preserve">
+    <value>Install all not-yet-installed styles of every font you've checked in the list, all at once.</value>
+  </data>
+  <data name="TooltipSelectForBulkInstall" xml:space="preserve">
+    <value>Check to include this font in "Install selected fonts".</value>
+  </data>
+  <data name="ErrorNoFontsSelectedForBulkInstall" xml:space="preserve">
+    <value>Check at least one font to install.</value>
+  </data>
+  <data name="ButtonSelectAllVisible" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="TooltipSelectAllVisible" xml:space="preserve">
+    <value>Check every font currently shown for "Install selected fonts" (fonts that are already fully installed don't need a checkbox). For example, filter to "Not installed" first, and this selects exactly those fonts.</value>
+  </data>
+  <data name="ButtonClearBulkInstallSelection" xml:space="preserve">
+    <value>Clear selection</value>
+  </data>
+  <data name="TooltipClearBulkInstallSelection" xml:space="preserve">
+    <value>Uncheck all bulk-install checkboxes.</value>
+  </data>
+  <data name="ErrorInstallFailedForFamilyStyle" xml:space="preserve">
+    <value>Installing '{0}' ({1}) failed: {2}</value>
+  </data>
+  <data name="ErrorInstallSelectedPartiallyFailed" xml:space="preserve">
+    <value>{0} of {1} styles were installed (across {2} selected fonts).</value>
+  </data>
+  <data name="StatusInstallSelectedSucceeded" xml:space="preserve">
+    <value>{0} styles installed for {1} selected fonts.</value>
+  </data>
+  <data name="LabelTags" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="ButtonAddTag" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="TooltipAddTag" xml:space="preserve">
+    <value>Add a tag to this font. If the tag already exists, it's simply linked instead of creating a duplicate.</value>
+  </data>
+  <data name="TooltipRemoveTag" xml:space="preserve">
+    <value>Remove this tag from this font (the tag itself still exists for other fonts, unless this was the last one).</value>
+  </data>
+  <data name="TooltipExistingTagSuggestion" xml:space="preserve">
+    <value>Link this existing tag to this font directly.</value>
+  </data>
+  <data name="LabelSearch" xml:space="preserve">
+    <value>Search:</value>
+  </data>
+  <data name="TooltipSearch" xml:space="preserve">
+    <value>Search by family name or by tag.</value>
+  </data>
+  <data name="FilterAllTags" xml:space="preserve">
+    <value>All tags</value>
+  </data>
+  <data name="TooltipResizeFontList" xml:space="preserve">
+    <value>Drag to resize the font list.</value>
+  </data>
+  <data name="LabelWatchedFolders" xml:space="preserve">
+    <value>Scanned folders</value>
+  </data>
+  <data name="TooltipRemoveWatchedFolder" xml:space="preserve">
+    <value>Remove this folder from the background scan</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="FilterInstalledOnly" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="FilterNotInstalledOnly" xml:space="preserve">
+    <value>Not installed</value>
+  </data>
+  <data name="TooltipFilterAll" xml:space="preserve">
+    <value>Show all fonts</value>
+  </data>
+  <data name="TooltipFilterInstalledOnly" xml:space="preserve">
+    <value>Show only fonts with at least one installed face</value>
+  </data>
+  <data name="TooltipFilterNotInstalledOnly" xml:space="preserve">
+    <value>Show only fonts with at least one face that isn't installed yet</value>
+  </data>
+  <data name="LabelFamily" xml:space="preserve">
+    <value>Family</value>
+  </data>
+  <data name="LabelAllStyles" xml:space="preserve">
+    <value>All styles</value>
+  </data>
+  <data name="LabelFileType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="SectionCharacterOverview" xml:space="preserve">
+    <value>Character overview</value>
+  </data>
+  <data name="CharacterOverviewUnavailable" xml:space="preserve">
+    <value>No character overview available for this font.</value>
+  </data>
+  <data name="CategoryUppercase" xml:space="preserve">
+    <value>Uppercase</value>
+  </data>
+  <data name="CategoryLowercase" xml:space="preserve">
+    <value>Lowercase</value>
+  </data>
+  <data name="CategoryDigits" xml:space="preserve">
+    <value>Digits</value>
+  </data>
+  <data name="CategoryPunctuation" xml:space="preserve">
+    <value>Punctuation</value>
+  </data>
+  <data name="CategoryDiacritics" xml:space="preserve">
+    <value>Diacritics</value>
+  </data>
+  <data name="CategorySymbols" xml:space="preserve">
+    <value>Symbols</value>
+  </data>
+  <data name="LabelCategory" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="LabelLicenseType" xml:space="preserve">
+    <value>License type</value>
+  </data>
+  <data name="EmptyStateNoSelectionTitle" xml:space="preserve">
+    <value>No fonts to show</value>
+  </data>
+  <data name="EmptyStateNoSelectionSubtitle" xml:space="preserve">
+    <value>No fonts match the current filter. Adjust the search or filters to see fonts.</value>
+  </data>
+  <data name="LabelLicenseTypeSuggested" xml:space="preserve">
+    <value>(suggested)</value>
+  </data>
+  <data name="TooltipLicenseTypeSuggestion" xml:space="preserve">
+    <value>Automatically suggested based on the license information inside the font file itself — this is not always reliable; click a different license type to correct it</value>
+  </data>
+  <data name="LabelCategorySuggested" xml:space="preserve">
+    <value>(suggested)</value>
+  </data>
+  <data name="TooltipCategorySuggestion" xml:space="preserve">
+    <value>Automatically suggested based on the font name — click a different category to correct it</value>
+  </data>
+  <data name="SectionCategoryFilter" xml:space="preserve">
+    <value>Categories</value>
+  </data>
+  <data name="FontCategoryAll" xml:space="preserve">
+    <value>All categories</value>
+  </data>
+  <data name="FontCategorySerif" xml:space="preserve">
+    <value>Serif</value>
+  </data>
+  <data name="FontCategorySansSerif" xml:space="preserve">
+    <value>Sans Serif</value>
+  </data>
+  <data name="FontCategoryScript" xml:space="preserve">
+    <value>Script</value>
+  </data>
+  <data name="FontCategoryDisplay" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="FontCategorySlabSerif" xml:space="preserve">
+    <value>Slab Serif</value>
+  </data>
+  <data name="FontCategoryMonospace" xml:space="preserve">
+    <value>Monospace</value>
+  </data>
+  <data name="FontCategoryBlackletter" xml:space="preserve">
+    <value>Blackletter</value>
+  </data>
+  <data name="FontCategorySymbol" xml:space="preserve">
+    <value>Symbol/Icon</value>
+  </data>
+  <data name="FontCategoryUnclassified" xml:space="preserve">
+    <value>Unclassified</value>
+  </data>
+  <data name="LicenseTypeUnknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="LicenseTypeFreeCommercial" xml:space="preserve">
+    <value>Free for commercial use</value>
+  </data>
+  <data name="LicenseTypePersonalUse" xml:space="preserve">
+    <value>Personal use</value>
+  </data>
+  <data name="LicenseTypeTrial" xml:space="preserve">
+    <value>Trial</value>
+  </data>
+  <data name="LicenseTypeCommercialPaid" xml:space="preserve">
+    <value>Commercial/paid</value>
+  </data>
+  <data name="LabelProjects" xml:space="preserve">
+    <value>Projects</value>
+  </data>
+  <data name="ButtonAddProject" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="TooltipAddProject" xml:space="preserve">
+    <value>Link a project to this font. If the project already exists, it's simply linked instead of creating a duplicate.</value>
+  </data>
+  <data name="TooltipRemoveProject" xml:space="preserve">
+    <value>Unlink this project from this font (the project itself always keeps existing, even if this was the last link).</value>
+  </data>
+  <data name="TooltipExistingProjectSuggestion" xml:space="preserve">
+    <value>Link this existing project to this font directly.</value>
+  </data>
+  <data name="FilterAllProjects" xml:space="preserve">
+    <value>All projects</value>
+  </data>
+  <data name="ButtonAddUsage" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="TooltipAddUsage" xml:space="preserve">
+    <value>Add a usage context for this font within this project, e.g. "App Header" or "Help text".</value>
+  </data>
+  <data name="TooltipRemoveUsage" xml:space="preserve">
+    <value>Remove this usage context.</value>
+  </data>
+  <data name="LabelProjectDirectory" xml:space="preserve">
+    <value>Project folder</value>
+  </data>
+  <data name="ButtonSetProjectDirectory" xml:space="preserve">
+    <value>Set folder…</value>
+  </data>
+  <data name="ButtonChangeProjectDirectory" xml:space="preserve">
+    <value>Change…</value>
+  </data>
+  <data name="TooltipSetProjectDirectory" xml:space="preserve">
+    <value>Choose a project folder, e.g. the resources folder of your C# project. Once set, the "Copy to project folder" button appears.</value>
+  </data>
+  <data name="TooltipChangeProjectDirectory" xml:space="preserve">
+    <value>Choose a different project folder for this project.</value>
+  </data>
+  <data name="TooltipClearProjectDirectory" xml:space="preserve">
+    <value>Clear the project folder for this project (the copy button disappears again).</value>
+  </data>
+  <data name="ButtonCopyToProjectDirectory" xml:space="preserve">
+    <value>Copy to project folder</value>
+  </data>
+  <data name="TooltipCopyToProjectDirectory" xml:space="preserve">
+    <value>Copy this font's files to the project folder. Existing files are overwritten. If the font changes later, just press this button again.</value>
+  </data>
+  <data name="ErrorCopyFailedForFile" xml:space="preserve">
+    <value>Failed to copy file '{0}': {1}</value>
+  </data>
+  <data name="ErrorCopyPartiallyFailed" xml:space="preserve">
+    <value>{0} of {1} files were copied.</value>
+  </data>
+  <data name="StatusCopySucceeded" xml:space="preserve">
+    <value>{0} file(s) copied to the project folder of project '{1}'.</value>
+  </data>
+  <data name="ErrorFileNotFound" xml:space="preserve">
+    <value>file not found at the stored location</value>
+  </data>
+  <data name="LabelUsageContext" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="LabelFilesPresentInDirectory" xml:space="preserve">
+    <value>Already in folder</value>
+  </data>
+  <data name="TooltipFilesPresentInDirectory" xml:space="preserve">
+    <value>This font's files are already in the project folder. If the font changed, just press "Copy to project folder" again.</value>
+  </data>
+  <data name="WindowTitleSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="TooltipOpenSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ButtonOpenSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SectionLanguageAndTheme" xml:space="preserve">
+    <value>Language and theme</value>
+  </data>
+  <data name="LabelEnableProjectsFeature" xml:space="preserve">
+    <value>Enable Projects feature</value>
+  </data>
+  <data name="TooltipEnableProjectsFeature" xml:space="preserve">
+    <value>Turns the Projects feature (filter and detail panel) on or off throughout the app.</value>
+  </data>
+  <data name="SectionManageProjects" xml:space="preserve">
+    <value>Manage projects</value>
+  </data>
+  <data name="ButtonCreateProject" xml:space="preserve">
+    <value>New project</value>
+  </data>
+  <data name="TooltipCreateProject" xml:space="preserve">
+    <value>Creates a new, empty project (not yet linked to any font).</value>
+  </data>
+  <data name="ButtonRenameProject" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="TooltipRenameProject" xml:space="preserve">
+    <value>Saves this project's new name.</value>
+  </data>
+  <data name="ButtonDeleteProject" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="TooltipDeleteProject" xml:space="preserve">
+    <value>Deletes this project entirely, including all font links and usage labels.</value>
+  </data>
+  <data name="ConfirmDeleteProjectTitle" xml:space="preserve">
+    <value>Delete project</value>
+  </data>
+  <data name="ConfirmDeleteProjectMessage" xml:space="preserve">
+    <value>Are you sure you want to delete the project '{0}'? All font links and usage labels for this project will be lost.</value>
+  </data>
+  <data name="ErrorProjectNameAlreadyExists" xml:space="preserve">
+    <value>A project with this name already exists.</value>
+  </data>
+  <data name="ButtonClose" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="LabelNoProjectsYet" xml:space="preserve">
+    <value>No projects created yet.</value>
+  </data>
+  <data name="ThemeNameLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeNameDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeNameLightBlue" xml:space="preserve">
+    <value>Light blue</value>
+  </data>
+  <data name="ThemeNameDarkBlue" xml:space="preserve">
+    <value>Dark blue</value>
+  </data>
+  <data name="ThemeNameDarkRed" xml:space="preserve">
+    <value>Dark red</value>
+  </data>
+  <data name="ThemeNameDarkGreen" xml:space="preserve">
+    <value>Dark green</value>
+  </data>
+  <data name="ThemeNameSepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+</root>

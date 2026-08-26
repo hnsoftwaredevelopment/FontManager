@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>FontManager</value>
+  </data>
+  <data name="MenuLanguage" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="MenuTheme" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="ColumnFamily" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="ColumnStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusInstalled" xml:space="preserve">
+    <value>Geïnstalleerd</value>
+  </data>
+  <data name="StatusNotInstalled" xml:space="preserve">
+    <value>Niet geïnstalleerd</value>
+  </data>
+  <data name="ButtonInstallFont" xml:space="preserve">
+    <value>Font installeren…</value>
+  </data>
+  <data name="ButtonRemoveFont" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
+  <data name="LabelPreviewText" xml:space="preserve">
+    <value>Eigen voorbeeldtekst</value>
+  </data>
+  <data name="LabelFontSize" xml:space="preserve">
+    <value>Lettergrootte</value>
+  </data>
+  <data name="LabelWeight" xml:space="preserve">
+    <value>Gewicht</value>
+  </data>
+  <data name="LabelStyle" xml:space="preserve">
+    <value>Stijl</value>
+  </data>
+  <data name="LabelStretch" xml:space="preserve">
+    <value>Breedte</value>
+  </data>
+  <data name="LabelFilePath" xml:space="preserve">
+    <value>Bestandslocatie</value>
+  </data>
+  <data name="LabelScope" xml:space="preserve">
+    <value>Installatiebereik</value>
+  </data>
+  <data name="ScopePerUser" xml:space="preserve">
+    <value>Deze gebruiker</value>
+  </data>
+  <data name="ScopeMachine" xml:space="preserve">
+    <value>Alle gebruikers (systeembreed)</value>
+  </data>
+  <data name="ScopeUnknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Zoek op naam…</value>
+  </data>
+  <data name="ConfirmRemoveTitle" xml:space="preserve">
+    <value>Font verwijderen</value>
+  </data>
+  <data name="ConfirmRemoveMessage" xml:space="preserve">
+    <value>Weet je zeker dat je '{0}' wilt verwijderen? Dit verwijdert het fontbestand van je computer.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Fout</value>
+  </data>
+  <data name="ErrorInstallFailed" xml:space="preserve">
+    <value>Het installeren van het font is mislukt: {0}</value>
+  </data>
+  <data name="ErrorRemoveFailed" xml:space="preserve">
+    <value>Het verwijderen van het font is mislukt: {0}</value>
+  </data>
+  <data name="ErrorMachineScopeRemove" xml:space="preserve">
+    <value>Systeembrede fonts kunnen nog niet via de app worden verwijderd.</value>
+  </data>
+  <data name="ErrorUnexpected" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden: {0}. De app blijft actief, maar controleer of alles nog correct wordt weergegeven.</value>
+  </data>
+  <data name="StatusBarCount" xml:space="preserve">
+    <value>{0} fonts gevonden</value>
+  </data>
+  <data name="PreviewPangram" xml:space="preserve">
+    <value>Pa's wijze lynx bezag vroom het fikse aquaduct</value>
+  </data>
+  <data name="PreviewDigits" xml:space="preserve">
+    <value>0123456789</value>
+  </data>
+  <data name="PreviewPunctuation" xml:space="preserve">
+    <value>!@#$%&amp;*()_+-=[]{}|;:'",.&lt;&gt;/?~`</value>
+  </data>
+  <data name="PreviewDiacritics" xml:space="preserve">
+    <value>é è ë ï ö ü à â ç ñ ß Ä Ö Ü</value>
+  </data>
+  <data name="TooltipInstallFont" xml:space="preserve">
+    <value>Installeer een .ttf- of .otf-bestand voor je eigen gebruikersaccount (geen adminrechten nodig).</value>
+  </data>
+  <data name="TooltipRemoveFont" xml:space="preserve">
+    <value>Alleen fonts die je zelf via deze app voor je gebruikersaccount hebt geïnstalleerd, kun je hier verwijderen. Systeemfonts kunnen (nog) niet via de app verwijderd worden.</value>
+  </data>
+  <data name="ButtonAddFolder" xml:space="preserve">
+    <value>Map toevoegen…</value>
+  </data>
+  <data name="ButtonInstallMissingStyles" xml:space="preserve">
+    <value>Ontbrekende stijlen installeren</value>
+  </data>
+  <data name="StatusPartiallyInstalled" xml:space="preserve">
+    <value>Deels geïnstalleerd</value>
+  </data>
+  <data name="StatusScanning" xml:space="preserve">
+    <value>{0} mappen doorzocht, {1} fonts gevonden…</value>
+  </data>
+  <data name="StatusScanFoundCount" xml:space="preserve">
+    <value>{0} niet-geïnstalleerde fonts gevonden in gescande mappen</value>
+  </data>
+  <data name="TooltipAddFolder" xml:space="preserve">
+    <value>Voeg een map toe die op de achtergrond wordt gescand op fontbestanden (.ttf/.otf/.ttc/.otc) die nog niet zijn geïnstalleerd.</value>
+  </data>
+  <data name="TooltipInstallMissingStyles" xml:space="preserve">
+    <value>Installeer alle nog niet-geïnstalleerde stijlen (bv. Regular/Bold/Italic) van dit font in één keer, voor je eigen gebruikersaccount.</value>
+  </data>
+  <data name="ErrorInstallFailedForStyle" xml:space="preserve">
+    <value>Installeren van stijl '{0}' is mislukt: {1}</value>
+  </data>
+  <data name="ErrorInstallPartiallyFailed" xml:space="preserve">
+    <value>{0} van de {1} stijlen zijn geïnstalleerd.</value>
+  </data>
+  <data name="ButtonInstallSelectedFonts" xml:space="preserve">
+    <value>Geselecteerde fonts installeren</value>
+  </data>
+  <data name="TooltipInstallSelectedFonts" xml:space="preserve">
+    <value>Installeer alle nog ontbrekende stijlen van elk font dat je in de lijst hebt aangevinkt, in één keer.</value>
+  </data>
+  <data name="TooltipSelectForBulkInstall" xml:space="preserve">
+    <value>Vink aan om dit font mee te nemen bij "Geselecteerde fonts installeren".</value>
+  </data>
+  <data name="ErrorNoFontsSelectedForBulkInstall" xml:space="preserve">
+    <value>Vink minstens één font aan om te installeren.</value>
+  </data>
+  <data name="ButtonSelectAllVisible" xml:space="preserve">
+    <value>Alles selecteren</value>
+  </data>
+  <data name="TooltipSelectAllVisible" xml:space="preserve">
+    <value>Vink alle op dit moment getoonde fonts aan voor "Geselecteerde fonts installeren" (fonts die al volledig geïnstalleerd zijn, hebben geen vinkje nodig). Filter je bijvoorbeeld eerst op "Niet geïnstalleerd", dan selecteert dit precies die fonts.</value>
+  </data>
+  <data name="ButtonClearBulkInstallSelection" xml:space="preserve">
+    <value>Selectie wissen</value>
+  </data>
+  <data name="TooltipClearBulkInstallSelection" xml:space="preserve">
+    <value>Zet alle aanvinkvakjes voor bulkinstallatie weer uit.</value>
+  </data>
+  <data name="ErrorInstallFailedForFamilyStyle" xml:space="preserve">
+    <value>Installeren van '{0}' ({1}) is mislukt: {2}</value>
+  </data>
+  <data name="ErrorInstallSelectedPartiallyFailed" xml:space="preserve">
+    <value>{0} van de {1} stijlen zijn geïnstalleerd (over {2} geselecteerde fonts).</value>
+  </data>
+  <data name="StatusInstallSelectedSucceeded" xml:space="preserve">
+    <value>{0} stijlen geïnstalleerd voor {1} geselecteerde fonts.</value>
+  </data>
+  <data name="LabelTags" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="ButtonAddTag" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="TooltipAddTag" xml:space="preserve">
+    <value>Voeg een tag toe aan dit font. Bestaat de tag al, dan wordt hij gewoon gekoppeld in plaats van dubbel aangemaakt.</value>
+  </data>
+  <data name="TooltipRemoveTag" xml:space="preserve">
+    <value>Verwijder deze tag van dit font (de tag zelf blijft bestaan voor andere fonts, tenzij dit de laatste was).</value>
+  </data>
+  <data name="TooltipExistingTagSuggestion" xml:space="preserve">
+    <value>Koppel deze bestaande tag direct aan dit font.</value>
+  </data>
+  <data name="LabelSearch" xml:space="preserve">
+    <value>Zoeken:</value>
+  </data>
+  <data name="TooltipSearch" xml:space="preserve">
+    <value>Zoek op familienaam of op tag.</value>
+  </data>
+  <data name="FilterAllTags" xml:space="preserve">
+    <value>Alle tags</value>
+  </data>
+  <data name="TooltipResizeFontList" xml:space="preserve">
+    <value>Sleep om de breedte van de fontlijst aan te passen.</value>
+  </data>
+  <data name="LabelWatchedFolders" xml:space="preserve">
+    <value>Gescande mappen</value>
+  </data>
+  <data name="TooltipRemoveWatchedFolder" xml:space="preserve">
+    <value>Verwijder deze map uit de achtergrondscan</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>Alles</value>
+  </data>
+  <data name="FilterInstalledOnly" xml:space="preserve">
+    <value>Geïnstalleerd</value>
+  </data>
+  <data name="FilterNotInstalledOnly" xml:space="preserve">
+    <value>Niet geïnstalleerd</value>
+  </data>
+  <data name="TooltipFilterAll" xml:space="preserve">
+    <value>Toon alle fonts</value>
+  </data>
+  <data name="TooltipFilterInstalledOnly" xml:space="preserve">
+    <value>Toon alleen fonts waarvan minstens één face is geïnstalleerd</value>
+  </data>
+  <data name="TooltipFilterNotInstalledOnly" xml:space="preserve">
+    <value>Toon alleen fonts waarvan minstens één face nog niet is geïnstalleerd</value>
+  </data>
+  <data name="LabelFamily" xml:space="preserve">
+    <value>Familie</value>
+  </data>
+  <data name="LabelAllStyles" xml:space="preserve">
+    <value>Alle stijlen</value>
+  </data>
+  <data name="LabelFileType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="SectionCharacterOverview" xml:space="preserve">
+    <value>Karakteroverzicht</value>
+  </data>
+  <data name="CharacterOverviewUnavailable" xml:space="preserve">
+    <value>Geen karakteroverzicht beschikbaar voor dit font.</value>
+  </data>
+  <data name="CategoryUppercase" xml:space="preserve">
+    <value>Hoofdletters</value>
+  </data>
+  <data name="CategoryLowercase" xml:space="preserve">
+    <value>Kleine letters</value>
+  </data>
+  <data name="CategoryDigits" xml:space="preserve">
+    <value>Cijfers</value>
+  </data>
+  <data name="CategoryPunctuation" xml:space="preserve">
+    <value>Leestekens</value>
+  </data>
+  <data name="CategoryDiacritics" xml:space="preserve">
+    <value>Diakritische tekens</value>
+  </data>
+  <data name="CategorySymbols" xml:space="preserve">
+    <value>Symbolen</value>
+  </data>
+  <data name="LabelCategory" xml:space="preserve">
+    <value>Categorie</value>
+  </data>
+  <data name="LabelLicenseType" xml:space="preserve">
+    <value>Licentietype</value>
+  </data>
+  <data name="EmptyStateNoSelectionTitle" xml:space="preserve">
+    <value>Geen fonts om te tonen</value>
+  </data>
+  <data name="EmptyStateNoSelectionSubtitle" xml:space="preserve">
+    <value>Er zijn geen fonts die aan het huidige filter voldoen. Pas de zoekopdracht of de filters aan om fonts te zien.</value>
+  </data>
+  <data name="LabelLicenseTypeSuggested" xml:space="preserve">
+    <value>(voorstel)</value>
+  </data>
+  <data name="TooltipLicenseTypeSuggestion" xml:space="preserve">
+    <value>Automatisch voorgesteld op basis van de licentie-informatie in het fontbestand zelf — dit is niet altijd betrouwbaar; klik op een ander licentietype om te corrigeren</value>
+  </data>
+  <data name="LabelCategorySuggested" xml:space="preserve">
+    <value>(voorstel)</value>
+  </data>
+  <data name="TooltipCategorySuggestion" xml:space="preserve">
+    <value>Automatisch voorgesteld op basis van de fontnaam — klik op een andere categorie om te corrigeren</value>
+  </data>
+  <data name="SectionCategoryFilter" xml:space="preserve">
+    <value>Categorieën</value>
+  </data>
+  <data name="FontCategoryAll" xml:space="preserve">
+    <value>Alle categorieën</value>
+  </data>
+  <data name="FontCategorySerif" xml:space="preserve">
+    <value>Serif</value>
+  </data>
+  <data name="FontCategorySansSerif" xml:space="preserve">
+    <value>Sans Serif</value>
+  </data>
+  <data name="FontCategoryScript" xml:space="preserve">
+    <value>Script</value>
+  </data>
+  <data name="FontCategoryDisplay" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="FontCategorySlabSerif" xml:space="preserve">
+    <value>Slab Serif</value>
+  </data>
+  <data name="FontCategoryMonospace" xml:space="preserve">
+    <value>Monospace</value>
+  </data>
+  <data name="FontCategoryBlackletter" xml:space="preserve">
+    <value>Blackletter</value>
+  </data>
+  <data name="FontCategorySymbol" xml:space="preserve">
+    <value>Symbool/icoon</value>
+  </data>
+  <data name="FontCategoryUnclassified" xml:space="preserve">
+    <value>Ongeclassificeerd</value>
+  </data>
+  <data name="LicenseTypeUnknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="LicenseTypeFreeCommercial" xml:space="preserve">
+    <value>Vrij commercieel</value>
+  </data>
+  <data name="LicenseTypePersonalUse" xml:space="preserve">
+    <value>Persoonlijk gebruik</value>
+  </data>
+  <data name="LicenseTypeTrial" xml:space="preserve">
+    <value>Trial</value>
+  </data>
+  <data name="LicenseTypeCommercialPaid" xml:space="preserve">
+    <value>Commercieel/betaald</value>
+  </data>
+  <data name="LabelProjects" xml:space="preserve">
+    <value>Projecten</value>
+  </data>
+  <data name="ButtonAddProject" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="TooltipAddProject" xml:space="preserve">
+    <value>Koppel een project aan dit font. Bestaat het project al, dan wordt het gewoon gekoppeld in plaats van dubbel aangemaakt.</value>
+  </data>
+  <data name="TooltipRemoveProject" xml:space="preserve">
+    <value>Ontkoppel dit project van dit font (het project zelf blijft altijd bestaan, ook als dit de laatste koppeling was).</value>
+  </data>
+  <data name="TooltipExistingProjectSuggestion" xml:space="preserve">
+    <value>Koppel dit bestaande project direct aan dit font.</value>
+  </data>
+  <data name="FilterAllProjects" xml:space="preserve">
+    <value>Alle projecten</value>
+  </data>
+  <data name="ButtonAddUsage" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="TooltipAddUsage" xml:space="preserve">
+    <value>Voeg een gebruikscontext toe voor dit font binnen dit project, bijvoorbeeld "Applicatie Header" of "Help teksten".</value>
+  </data>
+  <data name="TooltipRemoveUsage" xml:space="preserve">
+    <value>Verwijder deze gebruikscontext.</value>
+  </data>
+  <data name="LabelProjectDirectory" xml:space="preserve">
+    <value>Projectmap</value>
+  </data>
+  <data name="ButtonSetProjectDirectory" xml:space="preserve">
+    <value>Map instellen…</value>
+  </data>
+  <data name="ButtonChangeProjectDirectory" xml:space="preserve">
+    <value>Wijzigen…</value>
+  </data>
+  <data name="TooltipSetProjectDirectory" xml:space="preserve">
+    <value>Kies een projectmap, bijvoorbeeld de resources-map van je C#-project. Zodra deze is ingesteld verschijnt de knop "Kopieer naar projectmap".</value>
+  </data>
+  <data name="TooltipChangeProjectDirectory" xml:space="preserve">
+    <value>Kies een andere projectmap voor dit project.</value>
+  </data>
+  <data name="TooltipClearProjectDirectory" xml:space="preserve">
+    <value>Maak de projectmap van dit project weer leeg (de kopieer-knop verdwijnt daarna weer).</value>
+  </data>
+  <data name="ButtonCopyToProjectDirectory" xml:space="preserve">
+    <value>Kopieer naar projectmap</value>
+  </data>
+  <data name="TooltipCopyToProjectDirectory" xml:space="preserve">
+    <value>Kopieer de bestanden van dit font naar de projectmap. Bestaat een bestand daar al, dan wordt het overschreven. Wordt het font later gewijzigd, druk dan gewoon nog eens op deze knop.</value>
+  </data>
+  <data name="ErrorCopyFailedForFile" xml:space="preserve">
+    <value>Kopiëren van bestand '{0}' is mislukt: {1}</value>
+  </data>
+  <data name="ErrorCopyPartiallyFailed" xml:space="preserve">
+    <value>{0} van de {1} bestanden zijn gekopieerd.</value>
+  </data>
+  <data name="StatusCopySucceeded" xml:space="preserve">
+    <value>{0} bestand(en) gekopieerd naar de projectmap van project '{1}'.</value>
+  </data>
+  <data name="ErrorFileNotFound" xml:space="preserve">
+    <value>bestand niet gevonden op de opgeslagen locatie</value>
+  </data>
+  <data name="LabelUsageContext" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="LabelFilesPresentInDirectory" xml:space="preserve">
+    <value>Al in projectmap</value>
+  </data>
+  <data name="TooltipFilesPresentInDirectory" xml:space="preserve">
+    <value>De bestanden van dit font staan al in de projectmap. Is het font gewijzigd? Druk dan gewoon nog eens op "Kopieer naar projectmap".</value>
+  </data>
+  <data name="WindowTitleSettings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="TooltipOpenSettings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="ButtonOpenSettings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="SectionLanguageAndTheme" xml:space="preserve">
+    <value>Taal en thema</value>
+  </data>
+  <data name="LabelEnableProjectsFeature" xml:space="preserve">
+    <value>Projecten-functie inschakelen</value>
+  </data>
+  <data name="TooltipEnableProjectsFeature" xml:space="preserve">
+    <value>Schakelt de Projecten-functie (filter en detailpaneel) overal in de app aan of uit.</value>
+  </data>
+  <data name="SectionManageProjects" xml:space="preserve">
+    <value>Projecten beheren</value>
+  </data>
+  <data name="ButtonCreateProject" xml:space="preserve">
+    <value>Nieuw project</value>
+  </data>
+  <data name="TooltipCreateProject" xml:space="preserve">
+    <value>Maakt een nieuw, nog leeg project aan (nog niet aan een font gekoppeld).</value>
+  </data>
+  <data name="ButtonRenameProject" xml:space="preserve">
+    <value>Hernoemen</value>
+  </data>
+  <data name="TooltipRenameProject" xml:space="preserve">
+    <value>Slaat de nieuwe naam van dit project op.</value>
+  </data>
+  <data name="ButtonDeleteProject" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="TooltipDeleteProject" xml:space="preserve">
+    <value>Verwijdert dit project volledig, inclusief alle koppelingen met fonts en gebruikslabels.</value>
+  </data>
+  <data name="ConfirmDeleteProjectTitle" xml:space="preserve">
+    <value>Project verwijderen</value>
+  </data>
+  <data name="ConfirmDeleteProjectMessage" xml:space="preserve">
+    <value>Weet je zeker dat je het project '{0}' wilt verwijderen? Alle koppelingen met fonts en gebruikslabels van dit project gaan hierbij verloren.</value>
+  </data>
+  <data name="ErrorProjectNameAlreadyExists" xml:space="preserve">
+    <value>Er bestaat al een project met deze naam.</value>
+  </data>
+  <data name="ButtonClose" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="LabelNoProjectsYet" xml:space="preserve">
+    <value>Nog geen projecten aangemaakt.</value>
+  </data>
+  <data name="ThemeNameLight" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="ThemeNameDark" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="ThemeNameLightBlue" xml:space="preserve">
+    <value>Licht blauw</value>
+  </data>
+  <data name="ThemeNameDarkBlue" xml:space="preserve">
+    <value>Donker blauw</value>
+  </data>
+  <data name="ThemeNameDarkRed" xml:space="preserve">
+    <value>Donker rood</value>
+  </data>
+  <data name="ThemeNameDarkGreen" xml:space="preserve">
+    <value>Donker groen</value>
+  </data>
+  <data name="ThemeNameSepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+</root>

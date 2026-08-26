@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FontManager.Core</RootNamespace>
+    <AssemblyName>FontManager.Core</AssemblyName>
+    <!-- [LibraryImport] genereert interop-stubs die intern pointers gebruiken; zonder deze
+         schakelaar weigert de compiler die gegenereerde code (SYSLIB1062 / CS0227). -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyVersion>2026.8.26.0</AssemblyVersion>
+    <FileVersion>2026.8.26.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Fase 2: classificatie (categorieën/licentietype) wordt opgeslagen in SQLite in plaats van
+         het JSON-instellingenbestand — zie FontClassificationStore. -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
+  </ItemGroup>
+
+</Project>
